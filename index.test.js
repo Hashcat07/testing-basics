@@ -25,3 +25,7 @@ test("Ceasar Cipher",()=>{
 test("Caesar Cipher (Case Preserved)",()=>{
     expect(caesarCipher('HeLLo',3)).toMatch('KhOOr')
 })
+
+test("Caesar Cipher (Punctuations)",()=>{
+    expect(caesarCipher('Hello, World!',3)).toMatch('Khoor, Zruog!')
+})
