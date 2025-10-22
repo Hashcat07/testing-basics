@@ -21,3 +21,7 @@ test("Calculator",()=>{
 test("Ceasar Cipher",()=>{
     expect(caesarCipher('xyz',3)).toMatch('abc')
 })
+
+test("Caesar Cipher (Case Preserved)",()=>{
+    expect(caesarCipher('HeLLo',3)).toMatch('KhOOr')
+})

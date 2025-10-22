@@ -26,13 +26,11 @@ export const calculator={
 export const caesarCipher=(string,key)=>{
     let cipher=[]
     string.split('').map(char => {
-        let charCode=char.charCodeAt(char[0])+key
-        if(charCode>122)
-        {
-            let diff=charCode-122
-            charCode=97+diff-1
-        }
-        cipher.push(String.fromCharCode(charCode))
+      let charCode=char.charCodeAt(char[0])
+      if(charCode>=65&&charCode<=90)
+        cipher.push(String.fromCharCode(((charCode-65+key)%26)+65))
+      if(charCode>=97&&charCode<=122)
+        cipher.push(String.fromCharCode(((charCode-97+key)%26)+97))
     });
     return cipher.join('')
 }
