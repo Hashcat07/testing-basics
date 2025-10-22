@@ -1,6 +1,7 @@
 import {capitalize} from "./index"
 import {reverseString} from "./index"
 import {calculator} from "./index"
+import {caesarCipher} from "./index"
 
 test('Capitalize',()=>{
     expect(capitalize('string')).toBe('String')
@@ -15,4 +16,8 @@ test("Calculator",()=>{
     expect(calculator.sub(5,4)).toBe(1)
     expect(calculator.mul(2,3)).toBe(6)
     expect(calculator.div(6,2)).toBe(3)
+})
+
+test("Ceasar Cipher",()=>{
+    expect(caesarCipher('xyz',3)).toMatch('abc')
 })

@@ -18,6 +18,7 @@
     "test": "jest"
   },
   "dependencies": {
+    "core-js": "^3.46.0",
     "jest": "^30.2.0"
   },
   "devDependencies": {

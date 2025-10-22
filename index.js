@@ -22,3 +22,17 @@ export const calculator={
         return a/b
     }
 }
+
+export const caesarCipher=(string,key)=>{
+    let cipher=[]
+    string.split('').map(char => {
+        let charCode=char.charCodeAt(char[0])+key
+        if(charCode>122)
+        {
+            let diff=charCode-122
+            charCode=97+diff-1
+        }
+        cipher.push(String.fromCharCode(charCode))
+    });
+    return cipher.join('')
+}
