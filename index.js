@@ -36,3 +36,12 @@ export const caesarCipher=(string,key)=>{
     });
     return cipher.join('')
 }
+
+export const analyzeArray=(array)=>{
+    let average=array.reduce((prev , curr )=>prev+curr,0)/array.length
+    let min=Math.min(...array)
+    let max=Math.max(...array)
+    let length=array.length
+
+    return {average,min,max,length}
+}

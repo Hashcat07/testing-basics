@@ -2,6 +2,7 @@ import {capitalize} from "./index"
 import {reverseString} from "./index"
 import {calculator} from "./index"
 import {caesarCipher} from "./index"
+import {analyzeArray} from "./index"
 
 test('Capitalize',()=>{
     expect(capitalize('string')).toBe('String')
@@ -28,4 +29,13 @@ test("Caesar Cipher (Case Preserved)",()=>{
 
 test("Caesar Cipher (Punctuations)",()=>{
     expect(caesarCipher('Hello, World!',3)).toMatch('Khoor, Zruog!')
+})
+
+test("Analyze Array",()=>{
+    expect(analyzeArray([1,8,3,4,2,6])).toEqual({
+        average:4,
+        min:1,
+        max:8,
+        length:6
+    })
 })
